@@ -365,7 +365,7 @@ python manage.py test
 
 ## Следующий урок
 
-Lesson 15 - Images пока в разработке, поэтому ссылки на папку ещё нет.
+[Lesson 15 - Images](../15-images/README.md)
 
 ## Предыдущий урок
 

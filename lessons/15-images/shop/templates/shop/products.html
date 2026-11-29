@@ -1,0 +1,65 @@
+{% extends 'shop/base.html' %}
+
+{% block title %}{{ page_title }} - Django Shop{% endblock %}
+
+{% block content %}
+    <h2>{{ page_title }}</h2>
+
+    {% if user.is_authenticated %}
+        <p><a href="{% url 'product_create' %}">Добавить товар</a></p>
+    {% else %}
+        <p class="meta"><a href="{% url 'login' %}">Войдите</a>, чтобы добавлять товары.</p>
+    {% endif %}
+
+    {% if page_obj.paginator.count %}
+        <p class="meta">
+            Показаны товары {{ page_obj.start_index }}-{{ page_obj.end_index }}
+            из {{ page_obj.paginator.count }}.
+        </p>
+
+        <ul class="product-list">
+            {% for product in page_obj %}
+                <li>
+                    {% if product.image %}
+                        <a href="{% url 'product_detail' product.pk %}">
+                            <img src="{{ product.image.url }}" alt="{{ product.name }}" class="product-thumb">
+                        </a>
+                    {% endif %}
+                    <a href="{% url 'product_detail' product.pk %}">
+                        <strong>{{ product.name }}</strong>
+                    </a>
+                    - {{ product.price }} руб.
+                    {% if product.category %}
+                        <span class="meta">({{ product.category.name }})</span>
+                    {% endif %}
+                    {% if product.is_featured %}
+                        <span class="badge">На главной</span>
+                    {% endif %}
+                    {% if product.description %}
+                        <br>{{ product.description }}
+                    {% endif %}
+                </li>
+            {% endfor %}
+        </ul>
+
+        {% if page_obj.has_other_pages %}
+            <nav class="pagination" aria-label="Страницы списка товаров">
+                {% if page_obj.has_previous %}
+                    <a href="?page=1">&laquo; Первая</a>
+                    <a href="?page={{ page_obj.previous_page_number }}">&lsaquo; Назад</a>
+                {% endif %}
+
+                <span class="pagination-current">
+                    Страница {{ page_obj.number }} из {{ page_obj.paginator.num_pages }}
+                </span>
+
+                {% if page_obj.has_next %}
+                    <a href="?page={{ page_obj.next_page_number }}">Вперёд &rsaquo;</a>
+                    <a href="?page={{ page_obj.paginator.num_pages }}">Последняя &raquo;</a>
+                {% endif %}
+            </nav>
+        {% endif %}
+    {% else %}
+        <p>В базе пока нет товаров.</p>
+    {% endif %}
+{% endblock %}

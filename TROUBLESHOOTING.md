@@ -155,6 +155,22 @@ python manage.py migrate
 3. Обновите страницу без кеша: `Ctrl+F5`.
 4. Убедитесь, что `django.contrib.staticfiles` есть в `INSTALLED_APPS`.
 
+## `Cannot use ImageField because Pillow is not installed`
+
+С Lesson 15 проекту нужна библиотека Pillow. Установите зависимости урока заново (virtual environment должен быть активирован):
+
+```bash
+pip install -r requirements.txt
+```
+
+## Изображение товара не загружается или не показывается
+
+1. В форме есть `enctype="multipart/form-data"`. Без него браузер не отправит файл.
+2. Во view форма получает `request.FILES`: `ProductForm(request.POST, request.FILES)`.
+3. В `settings.py` заданы `MEDIA_URL` и `MEDIA_ROOT`.
+4. В `django_shop/urls.py` подключён `static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)`. Он работает только при `DEBUG = True`.
+5. В шаблоне используется `{{ product.image.url }}`, а не `{{ product.image }}`.
+
 ## Если ошибка осталась
 
 Выполните:
