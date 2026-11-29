@@ -425,6 +425,8 @@ python manage.py test
 
 Для тестов тоже нужен файл `.env`: без `DJANGO_SECRET_KEY` Django не загрузит настройки.
 
+Если вы ещё не выполняли `collectstatic`, во время тестов появится предупреждение `UserWarning: No directory at: ...staticfiles`. Это WhiteNoise сообщает, что папки `staticfiles/` пока нет. На результат тестов оно не влияет, а после `python manage.py collectstatic` исчезнет.
+
 Django всегда запускает тесты с `DEBUG=False`, то есть почти как в production. Новый класс `ProductionSettingsTests` проверяет:
 
 - `SECRET_KEY` задан и это не старый публичный ключ из прошлых уроков;
