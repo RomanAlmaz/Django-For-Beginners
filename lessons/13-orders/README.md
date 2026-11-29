@@ -252,7 +252,7 @@ python manage.py test
 
 ## Следующий урок
 
-Lesson 14 - Pagination пока в разработке, поэтому ссылки на папку ещё нет.
+[Lesson 14 - Pagination](../14-pagination/README.md)
 
 ## Предыдущий урок
 

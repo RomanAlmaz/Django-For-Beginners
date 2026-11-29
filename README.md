@@ -71,8 +71,9 @@ Django позволяет сосредоточиться на логике са�
 | 11 | Authorization (ownership) |
 | 12 | Cart (sessions) |
 | 13 | Orders |
+| 14 | Pagination |
 
-Уроки 14-17 (в разработке): Pagination, Images, REST API, Production - **каждый отдельно**.
+Уроки 15-17 (в разработке): Images, REST API, Production - **каждый отдельно**.
 
 **Каждый урок - отдельный рабочий проект.** Откройте папку в `lessons/`, `migrate`, `runserver`.
 
@@ -80,10 +81,11 @@ Django позволяет сосредоточиться на логике са�
 
 - **Lessons 00-10** - основы Django: project, views, templates, models, forms и authentication.
 - **Lessons 11-13** - переход к реальному backend-коду: права на объекты, session-корзина и транзакции.
+- **Lessons 14-17** - отдельные темы поверх готового магазина: pagination, изображения, API и production.
 
 Во второй части нормально возвращаться к предыдущим урокам. Не нужно запоминать все механизмы с первого раза.
 
-Lesson 13 завершает первый цельный курс. Pagination, search, API и production-настройки относятся к следующему уровню и не должны усложнять первые 14 уроков.
+Lesson 13 завершает первый цельный курс. Pagination, изображения, API и production-настройки относятся к следующему уровню, поэтому каждая из этих тем вынесена в отдельный урок и не усложняет Lessons 00-13.
 
 Интерфейс тоже развивается постепенно: Lesson 04 добавляет базовые стили, Lesson 07 оформляет формы, а Lessons 11-13 переходят к более цельной responsive-вёрстке. Поэтому ранние уроки намеренно выглядят проще поздних.
 
@@ -104,9 +106,9 @@ Lesson 13 завершает первый цельный курс. Pagination, s
 11. Authorization        - ownership, свои отзывы
 12. Cart                 - корзина через sessions
 13. Orders               - Order, OrderItem, checkout, transaction.atomic()
+14. Pagination           - постраничный список, Paginator
 
-🚧 Lessons 14-17 - в разработке:
-14. Pagination           - постраничный список
+🚧 Lessons 15-17 - в разработке:
 15. Images               - загрузка изображений
 16. REST API             - Django REST Framework
 17. Production           - deploy, SECRET_KEY через .env
@@ -122,7 +124,6 @@ Django-For-Beginners/
 ├── CONTRIBUTING.md
 ├── LICENSE
 ├── .gitignore
-├── CURSOR_INSTRUCTIONS.txt
 └── lessons/
     ├── 00-hello-django/
     ├── 01-first-app/
@@ -205,6 +206,7 @@ pip install -r requirements.txt
 | 11 | Authorization (ownership) | [lessons/11-authorization](lessons/11-authorization/) |
 | 12 | Cart (sessions) | [lessons/12-cart](lessons/12-cart/) |
 | 13 | Orders | [lessons/13-orders](lessons/13-orders/) |
+| 14 | Pagination | [lessons/14-pagination](lessons/14-pagination/) |
 
 ## Итоговый проект
 

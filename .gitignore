@@ -45,7 +45,6 @@ __pycache__/
 # IDE
 .idea/
 .vscode/
-.cursor/
 *.swp
 *.swo
 
