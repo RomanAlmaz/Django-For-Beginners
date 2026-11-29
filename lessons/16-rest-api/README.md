@@ -537,7 +537,7 @@ python manage.py test
 
 ## Следующий урок
 
-Lesson 17 - Production пока в разработке, поэтому ссылки на папку ещё нет.
+[Lesson 17 - Production](../17-production/README.md)
 
 ## Предыдущий урок
 

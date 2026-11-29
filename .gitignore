@@ -37,6 +37,10 @@ db.sqlite3
 db.sqlite3-journal
 *.sqlite3
 media/
+staticfiles/
+
+# Secrets (environment variables)
+.env
 
 # Never commit Python cache
 __pycache__/

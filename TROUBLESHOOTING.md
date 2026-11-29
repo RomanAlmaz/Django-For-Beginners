@@ -175,6 +175,40 @@ pip install -r requirements.txt
 
 Изменять товары через API могут только вошедшие пользователи. В браузере войдите на сайте через **Вход**, а затем откройте `/api/products/`. Из командной строки передайте логин и пароль: `curl -u username:password ...`.
 
+## `ImproperlyConfigured: Не задан DJANGO_SECRET_KEY`
+
+С Lesson 17 настройки читаются из файла `.env`. Создайте его рядом с `manage.py` по образцу `.env.example` и вставьте новый ключ (команда для создания ключа есть в README Lesson 17).
+
+**Windows (Command Prompt):**
+
+```bat
+copy .env.example .env
+```
+
+**Linux / macOS:**
+
+```bash
+cp .env.example .env
+```
+
+## `Bad Request (400)` после `DJANGO_DEBUG=False`
+
+Адрес, который вы открыли, не указан в `DJANGO_ALLOWED_HOSTS` в `.env`. Для локальной проверки там должно быть `127.0.0.1,localhost`.
+
+## Нет CSS при `DJANGO_DEBUG=False`
+
+1. Выполните `python manage.py collectstatic`.
+2. Проверьте, что `'whitenoise.middleware.WhiteNoiseMiddleware'` стоит в `MIDDLEWARE` сразу после `SecurityMiddleware`.
+3. После изменения CSS снова выполните `collectstatic`.
+
+## `waitress-serve` не является командой
+
+Virtual environment не активирован или зависимости Lesson 17 не установлены. Активируйте venv и выполните `pip install -r requirements.txt`.
+
+## Gunicorn: `No module named 'fcntl'`
+
+Gunicorn не работает на Windows. Для локального запуска используйте Waitress (`waitress-serve`), Gunicorn - на Linux-сервере.
+
 ## Изображение товара не загружается или не показывается
 
 1. В форме есть `enctype="multipart/form-data"`. Без него браузер не отправит файл.

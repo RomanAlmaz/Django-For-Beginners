@@ -74,8 +74,7 @@ Django позволяет сосредоточиться на логике са�
 | 14 | Pagination |
 | 15 | Images |
 | 16 | REST API (Django REST Framework) |
-
-Урок 17 (в разработке): Production - отдельной темой.
+| 17 | Production |
 
 **Каждый урок - отдельный рабочий проект.** Откройте папку в `lessons/`, `migrate`, `runserver`.
 
@@ -111,10 +110,10 @@ Lesson 13 завершает первый цельный курс. Pagination, �
 14. Pagination           - постраничный список, Paginator
 15. Images               - ImageField, MEDIA_ROOT, загрузка изображений
 16. REST API             - Django REST Framework, serializers, ViewSets
-
-🚧 Lesson 17 - в разработке:
-17. Production           - deploy, SECRET_KEY через .env
+17. Production           - .env, DEBUG=False, collectstatic, Waitress
 ```
+
+Все 18 уроков (00-17) готовы. Что изучать после курса - в конце README [Lesson 17](lessons/17-production/README.md).
 
 ## Структура репозитория
 
@@ -165,6 +164,7 @@ cd Django-For-Beginners/lessons/00-hello-django
 | Django | **5.2.12** (в `requirements.txt` каждого урока) |
 | Pillow | **13.0.0** (с Lesson 15, нужна для изображений товаров) |
 | Django REST Framework | **3.18.3** (с Lesson 16, нужен для API) |
+| python-dotenv, WhiteNoise, Waitress | **1.2.4**, **6.12.0**, **3.0.2** (Lesson 17, production-настройки) |
 | Терминал | Command Prompt, PowerShell или Git Bash на Windows |
 | Git | для клонирования репозитория |
 
@@ -213,6 +213,7 @@ pip install -r requirements.txt
 | 14 | Pagination | [lessons/14-pagination](lessons/14-pagination/) |
 | 15 | Images | [lessons/15-images](lessons/15-images/) |
 | 16 | REST API | [lessons/16-rest-api](lessons/16-rest-api/) |
+| 17 | Production | [lessons/17-production](lessons/17-production/) |
 
 ## Итоговый проект
 
