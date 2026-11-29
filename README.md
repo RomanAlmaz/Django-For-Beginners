@@ -47,7 +47,7 @@ Django позволяет сосредоточиться на логике са�
 
 ## Что вы построите
 
-В финале курса у вас будет **небольшой** учебный интернет-магазин: каталог, корзина, заказы, регистрация, отзывы. Отдельные уроки позже добавят API и базовый production deploy - **по одной теме на урок**, не всё вместе.
+В финале курса у вас будет **небольшой** учебный интернет-магазин: каталог, корзина, заказы, регистрация, отзывы. Отдельные уроки добавляют REST API и базовый production deploy - **по одной теме на урок**, не всё вместе.
 
 Главная ценность курса:
 
@@ -73,8 +73,9 @@ Django позволяет сосредоточиться на логике са�
 | 13 | Orders |
 | 14 | Pagination |
 | 15 | Images |
+| 16 | REST API (Django REST Framework) |
 
-Уроки 16-17 (в разработке): REST API, Production - **каждый отдельно**.
+Урок 17 (в разработке): Production - отдельной темой.
 
 **Каждый урок - отдельный рабочий проект.** Откройте папку в `lessons/`, `migrate`, `runserver`.
 
@@ -109,9 +110,9 @@ Lesson 13 завершает первый цельный курс. Pagination, �
 13. Orders               - Order, OrderItem, checkout, transaction.atomic()
 14. Pagination           - постраничный список, Paginator
 15. Images               - ImageField, MEDIA_ROOT, загрузка изображений
+16. REST API             - Django REST Framework, serializers, ViewSets
 
-🚧 Lessons 16-17 - в разработке:
-16. REST API             - Django REST Framework
+🚧 Lesson 17 - в разработке:
 17. Production           - deploy, SECRET_KEY через .env
 ```
 
@@ -163,6 +164,7 @@ cd Django-For-Beginners/lessons/00-hello-django
 | Python | **3.14.x** (рекомендуется; автор Roman проверял курс на **3.14.3**) |
 | Django | **5.2.12** (в `requirements.txt` каждого урока) |
 | Pillow | **13.0.0** (с Lesson 15, нужна для изображений товаров) |
+| Django REST Framework | **3.18.3** (с Lesson 16, нужен для API) |
 | Терминал | Command Prompt, PowerShell или Git Bash на Windows |
 | Git | для клонирования репозитория |
 
@@ -210,6 +212,7 @@ pip install -r requirements.txt
 | 13 | Orders | [lessons/13-orders](lessons/13-orders/) |
 | 14 | Pagination | [lessons/14-pagination](lessons/14-pagination/) |
 | 15 | Images | [lessons/15-images](lessons/15-images/) |
+| 16 | REST API | [lessons/16-rest-api](lessons/16-rest-api/) |
 
 ## Итоговый проект
 

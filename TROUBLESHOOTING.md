@@ -163,6 +163,18 @@ python manage.py migrate
 pip install -r requirements.txt
 ```
 
+## `No module named 'rest_framework'`
+
+С Lesson 16 проекту нужна библиотека Django REST Framework. Установите зависимости урока заново:
+
+```bash
+pip install -r requirements.txt
+```
+
+## API отвечает `403` на POST, PUT, PATCH или DELETE
+
+Изменять товары через API могут только вошедшие пользователи. В браузере войдите на сайте через **Вход**, а затем откройте `/api/products/`. Из командной строки передайте логин и пароль: `curl -u username:password ...`.
+
 ## Изображение товара не загружается или не показывается
 
 1. В форме есть `enctype="multipart/form-data"`. Без него браузер не отправит файл.

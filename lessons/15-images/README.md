@@ -360,7 +360,7 @@ python manage.py test
 
 ## Следующий урок
 
-Lesson 16 - REST API пока в разработке, поэтому ссылки на папку ещё нет.
+[Lesson 16 - REST API](../16-rest-api/README.md)
 
 ## Предыдущий урок
 
